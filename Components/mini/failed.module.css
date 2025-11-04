@@ -1,0 +1,39 @@
+/* failed.module.css */
+.container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #ef4444; /* red for error */
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  font-weight: bold;
+  z-index: 10000;
+  animation: slideIn 0.4s ease, fadeOut 0.4s ease 2.5s forwards; /* auto fade out */
+}
+
+/* Message text */
+.message {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}

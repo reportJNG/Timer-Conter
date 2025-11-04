@@ -1,0 +1,65 @@
+.container{
+  width: 100%;
+  min-height: 100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:50px;
+  color:#f5f5f5;
+}
+
+.timecomp{
+    font-size:4rem;
+    font-weight:700;
+    font-family: "Orbitron", sans-serif;
+    color:white;
+    text-shadow:0 0 15px rgba(255,255,255,0.7);
+}
+
+.buttonbox{
+    display:flex;
+    gap:20px;
+}
+
+.btnstart,.btnpause{
+    padding:12px 30px;
+    border:none;
+    border-radius:18px;
+    font-weight:600;
+    font-size:1.1rem;
+    cursor:pointer;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,0.08);
+    color:white;
+    transition:all .25s ease;
+    box-shadow:0 0 10px rgba(255,255,255,0.15);
+}
+
+.btnstart:hover{
+    background:rgba(0,255,140,0.25);
+    box-shadow:0 0 18px rgba(0,255,140,0.4);
+}
+
+.btnpause:hover{
+    background:rgba(255,0,102,0.25);
+    box-shadow:0 0 18px rgba(255,0,102,0.4);
+}
+
+/* failure message animation */
+@keyframes shake{
+    0%{ transform:translateX(0);}
+    20%{ transform:translateX(-6px);}
+    40%{ transform:translateX(6px);}
+    60%{ transform:translateX(-6px);}
+    80%{ transform:translateX(6px);}
+    100%{ transform:translateX(0);}
+}
+
+.failure{
+    color:#ff204d;
+    font-size:1.4rem;
+    font-weight:700;
+    text-shadow:0 0 10px rgba(255,0,50,0.6);
+    animation:shake .25s linear;
+}
